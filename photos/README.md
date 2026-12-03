@@ -5,7 +5,7 @@
 | | |
 | --- | --- |
 | ![Pièces sur la table de travail et essai de structure à fentes](atelier-decoupe.jpg) | ![Anneaux et nervures en cours d’assemblage](montage-en-cours.jpg) |
-| Pièces après découpe et préparation de l’assemblage | Montage à blanc des couches |
+| Pièces après découpe à la Cricut  et préparation de l’assemblage | Montage à blanc des couches |
 | ![Plaque après retrait des pièces découpées](planche-decoupee.jpg) | ![Deux éprouvettes carrées pour vérifier les encoches](eprouvettes-encoches.jpg) |
 | Planche après découpe | Éprouvettes d’emboîtement |
 
