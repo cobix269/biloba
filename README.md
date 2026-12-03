@@ -34,6 +34,3 @@ Le matériau influence directement le montage. Une pièce fine se plie pendant l
 
 La notice illustrée de la version kraft détaille les **22 niveaux et 35 pièces**. Elle utilise 17 anneaux entiers, 10 demi-anneaux et 8 nervures. On engage d’abord les anneaux sur une nervure, puis on ajoute la nervure opposée. Les deux lobes se préparent à plat avant de rejoindre la structure centrale. Les quatre nervures diagonales ferment ensuite les côtés. [Ouvrir la notice](notice/Biloba-montage-pas-a-pas.pdf)
 
-## Présentation et validations restantes
-
-Le brief demande de masquer une ampoule nue et de permettre une pose et une dépose faciles sur le cordon, avec un abat-jour assez léger pour la suspension. Les photos montrent l’assemblage de la structure. La masse, la tenue sur le cordon, la pose et la dépose sur le luminaire et le rendu lumineux réel restent à documenter.
