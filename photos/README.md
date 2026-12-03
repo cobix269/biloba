@@ -1,5 +1,10 @@
 # Galerie du prototype Biloba
 
+## Croquis de conception
+
+- [Planche des explorations de formes](croquis-explorations.jpg)
+- [Croquis de Biloba et variation des contours](croquis-biloba.jpg)
+
 ## Fabrication
 
 | | |
@@ -14,5 +19,5 @@
 | | |
 | --- | --- |
 | ![Vue de face](prototype-face.jpg) | ![Vue de trois quarts](prototype-trois-quarts.jpg) |
-| ![Vue sous l’abat-jour](prototype-dessous.jpg) | ![Vue des pièces en place](prototype-assemblage.jpg) |
+| ![Vue sous l’abat-jour](prototype-dessous.jpg) | ![Vue du premier prototype](../photoPremierprotoype.jpg) |
 | ![Détail du col](prototype-col.jpg) | ![Vue dans l’axe des anneaux](prototype-vue-axiale.jpg) |

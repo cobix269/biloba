@@ -12,6 +12,20 @@ Biloba est un prototype d’abat-jour en volume, assemblé à partir de pièces 
 
 Zoé s’intéressait aux formes naturelles, notamment aux bois de cerf, aux aurores boréales et aux systèmes de croissance. Raphaël explorait la silhouette de la feuille de ginkgo. Nous avons choisi de conserver le dessin de la feuille dans les coupes horizontales, puis de faire varier leur taille et leur espacement pour créer un volume qui change selon le point de vue. Les nervures verticales se resserrent au sommet et prolongent le volume comme la tige d’une feuille.
 
+### Croquis de conception
+
+Les premières recherches comparent des volumes suspendus inspirés des aurores boréales, des bois de cerf et de formes en couches. Le croquis de Biloba fixe ensuite le passage de la feuille au volume avec trois échelles de contour, une vue de côté et une vue de dessous.
+
+[![Planche des premières explorations de formes](photos/croquis-explorations.jpg)](photos/croquis-explorations.jpg)
+
+*Premières pistes de forme, de structure et de passage de la lumière.*
+
+[![Croquis annoté de Biloba, vues de côté et de dessous et trois tailles de feuille](photos/croquis-biloba.jpg)](photos/croquis-biloba.jpg)
+
+*Principe retenu pour Biloba. Les contours de tailles différentes donnent le profil de l’abat-jour et dessinent les deux lobes vus du dessous.*
+
+### Lumière et perception
+
 Notre intention était de créer une lumière d’ambiance calme. Les niveaux serrés masquent une partie de la vue directe de l’ampoule. Les intervalles entre les couches laissent passer des bandes de lumière, comme entre les lames d’un store. À l’arrêt, la silhouette et la répétition des contours dominent. Une fois la source allumée, on s’attend à ce que les vides deviennent plus visibles et que les ombres soulignent le rythme des couches. Ce comportement est illustré par une [simulation de la variante à tige](notice/Simulation-eclairage-tige.jpg). Les vues du prototype physique documentent sa géométrie à l’arrêt.
 
 ## Fabrication et essais
